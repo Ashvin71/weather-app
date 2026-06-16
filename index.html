@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Weather Finder</h1>
+    <div class="search-row">
+      <input type="text" id="cityInput" placeholder="Enter city name...">
+      <button id="searchBtn">Search</button>
+    </div>
+    <div id="message" class="message"></div>
+    <div id="weatherCard" class="weather-card hidden">
+      <h2 id="cityName"></h2>
+      <p id="description"></p>
+      <div class="temp" id="temperature"></div>
+      <div class="details">
+        <div><span id="humidity"></span><br><small>Humidity</small></div>
+        <div><span id="wind"></span><br><small>Wind</small></div>
+        <div><span id="feelsLike"></span><br><small>Feels Like</small></div>
+      </div>
+    </div>
+    <p class="note">Note: Uses Open-Meteo free API. Type a city, hit search, or press Enter.</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
